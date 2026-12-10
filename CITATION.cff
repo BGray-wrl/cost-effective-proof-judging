@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Cost-Effective Automated Judging of Natural-Language Mathematical Proofs"
+authors:
+  - family-names: Grayzel
+    given-names: Benjamin
+preferred-citation:
+  type: article
+  title: "Cost-Effective Automated Judging of Natural-Language Mathematical Proofs"
+  authors:
+    - family-names: Grayzel
+      given-names: Benjamin
+  journal: "arXiv preprint arXiv:2608.00004"
+  year: 2026
+  notes: "MATH-AI Workshop at NeurIPS 2026"
+  url: "https://arxiv.org/abs/2608.00004"

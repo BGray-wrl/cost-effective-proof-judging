@@ -1,0 +1,11 @@
+reference,system,n_shared,diff,ci95_lo,ci95_hi,ci90_lo,ci90_hi,non_inferior_at_005,tost_equivalent_at_005
+Claude Opus 4.7,GPT-OSS-120B,200,+0.020,-0.025,+0.070,-0.020,+0.060,True,False
+Claude Opus 4.7,DeepSeek-V4-Flash,200,+0.005,-0.045,+0.055,-0.035,+0.045,True,True
+Claude Opus 4.7,Gemma-4-31B,200,-0.060,-0.100,-0.025,-0.095,-0.030,False,False
+Claude Opus 4.7,Cheap consensus (trio),200,+0.000,-0.040,+0.040,-0.030,+0.035,True,True
+Claude Opus 4.7,Gemini 3.1 Pro,200,-0.015,-0.045,+0.015,-0.040,+0.010,True,True
+Gemini 3.1 Pro,GPT-OSS-120B,200,+0.035,-0.015,+0.090,-0.010,+0.080,True,False
+Gemini 3.1 Pro,DeepSeek-V4-Flash,200,+0.020,-0.030,+0.070,-0.020,+0.060,True,False
+Gemini 3.1 Pro,Gemma-4-31B,200,-0.045,-0.085,-0.005,-0.080,-0.010,False,False
+Gemini 3.1 Pro,Cheap consensus (trio),200,+0.015,-0.030,+0.060,-0.020,+0.055,True,False
+Gemini 3.1 Pro,Claude Opus 4.7,200,+0.015,-0.015,+0.045,-0.010,+0.040,True,True

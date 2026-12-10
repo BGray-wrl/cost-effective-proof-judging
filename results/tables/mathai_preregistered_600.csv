@@ -1,0 +1,10 @@
+system,n,pass_agree,kappa,precision,recall,f1
+DeepSeek-V4-Flash,600,0.878,0.737,0.843,0.824,0.833
+GPT-OSS-120B,600,0.837,0.664,0.729,0.887,0.800
+Gemma-4-31B,600,0.807,0.622,0.662,0.973,0.788
+DeepSeek + GPT-OSS,600,0.873,0.723,0.861,0.783,0.820
+DeepSeek + Gemma,600,0.878,0.737,0.843,0.824,0.833
+GPT-OSS + Gemma,600,0.868,0.724,0.786,0.882,0.832
+Majority vote (trio),600,0.873,0.738,0.776,0.923,0.843
+All-three-pass,600,0.873,0.723,0.861,0.783,0.820
+Fail-everything baseline,600,0.632,0.000,—,0.000,—

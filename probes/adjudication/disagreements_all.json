@@ -1,0 +1,1223 @@
+{
+  "n_full": 1000,
+  "n_valid": 1000,
+  "n_invalid": 0,
+  "tp": 265,
+  "fp": 45,
+  "tn": 614,
+  "fn": 76,
+  "false_positives": [
+    {
+      "grading_id": "GB-0005",
+      "set": "FP",
+      "human_score": 5,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0095",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 6.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0096",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 6.0,
+      "gemma_4_31b_score": 6.0,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0153",
+      "set": "FP",
+      "human_score": 3,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0187",
+      "set": "FP",
+      "human_score": 5,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 6,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0350",
+      "set": "FP",
+      "human_score": 2,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0370",
+      "set": "FP",
+      "human_score": 2,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0375",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0376",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0377",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 6,
+      "deepseek_v4_flash_score": 6,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0378",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 6,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0379",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 6,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0381",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0382",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 7.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0383",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 7.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0384",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 6,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0385",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 6,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0389",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 6.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0390",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 7.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0392",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0395",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 7.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0397",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 6,
+      "deepseek_v4_flash_score": 6,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0398",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 7.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0403",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0404",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0409",
+      "set": "FP",
+      "human_score": 5,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 6.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0411",
+      "set": "FP",
+      "human_score": 5,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 7.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0412",
+      "set": "FP",
+      "human_score": 5,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0413",
+      "set": "FP",
+      "human_score": 5,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0426",
+      "set": "FP",
+      "human_score": 0,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0428",
+      "set": "FP",
+      "human_score": 0,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0436",
+      "set": "FP",
+      "human_score": 1,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 7.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0437",
+      "set": "FP",
+      "human_score": 1,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 7.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0561",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 6,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0563",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0568",
+      "set": "FP",
+      "human_score": 5,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0570",
+      "set": "FP",
+      "human_score": 5,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0623",
+      "set": "FP",
+      "human_score": 2,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0777",
+      "set": "FP",
+      "human_score": 1,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 7.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0845",
+      "set": "FP",
+      "human_score": 5,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 6,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0888",
+      "set": "FP",
+      "human_score": 4,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 7.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0911",
+      "set": "FP",
+      "human_score": 0,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0944",
+      "set": "FP",
+      "human_score": 1,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 7.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0959",
+      "set": "FP",
+      "human_score": 1,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 7.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": true,
+      "human_pass": false
+    },
+    {
+      "grading_id": "GB-0992",
+      "set": "FP",
+      "human_score": 0,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 7.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": true,
+      "human_pass": false
+    }
+  ],
+  "false_negatives": [
+    {
+      "grading_id": "GB-0012",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 0.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0018",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 1,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0023",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0026",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 0.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0064",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 0,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0102",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 0.0,
+      "gemma_4_31b_score": 1.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0107",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 1.0,
+      "deepseek_v4_flash_score": 0.0,
+      "gemma_4_31b_score": 6.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0122",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 1,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0155",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 1,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0156",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 6,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0157",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 0.0,
+      "deepseek_v4_flash_score": 0.0,
+      "gemma_4_31b_score": 6.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0158",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 1,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0188",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 1.0,
+      "deepseek_v4_flash_score": 0.0,
+      "gemma_4_31b_score": 1.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0189",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0190",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 6,
+      "deepseek_v4_flash_score": 1,
+      "gemma_4_31b_score": 1,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0191",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 6,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 6,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0192",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0207",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 0.0,
+      "deepseek_v4_flash_score": 0.0,
+      "gemma_4_31b_score": 0.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0250",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 1,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0251",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 1.0,
+      "deepseek_v4_flash_score": 0.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0254",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 1,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0255",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 6,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0256",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 0,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0258",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 6.0,
+      "deepseek_v4_flash_score": 0.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0259",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 6,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0415",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 0.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0416",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0417",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0418",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 6,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0420",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 6,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 6,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0439",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 1.0,
+      "deepseek_v4_flash_score": 0.0,
+      "gemma_4_31b_score": 1.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0456",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 1,
+      "deepseek_v4_flash_score": 1,
+      "gemma_4_31b_score": 1,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0458",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 1.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0513",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 5,
+      "deepseek_v4_flash_score": 6,
+      "gemma_4_31b_score": 6,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0539",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 1,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0540",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 6,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0542",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 0.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0545",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 0,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0546",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 1,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 1,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0573",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 0.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0574",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 1,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0576",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 1,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0578",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 1,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0579",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 0.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0580",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0581",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 1.0,
+      "deepseek_v4_flash_score": 1.0,
+      "gemma_4_31b_score": 1.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0582",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0583",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 6,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0584",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 1.0,
+      "deepseek_v4_flash_score": 7.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0591",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 1,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0592",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 1.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0651",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 0.0,
+      "gemma_4_31b_score": 1.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0675",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 6.0,
+      "deepseek_v4_flash_score": 0.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0679",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 1,
+      "deepseek_v4_flash_score": 1,
+      "gemma_4_31b_score": 6,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0682",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 3.0,
+      "gemma_4_31b_score": 6.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0739",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 0.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0742",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 0,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0743",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 0.0,
+      "deepseek_v4_flash_score": 0.0,
+      "gemma_4_31b_score": 0.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0746",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0747",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 0.0,
+      "deepseek_v4_flash_score": 7.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0749",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 7.0,
+      "deepseek_v4_flash_score": 0.0,
+      "gemma_4_31b_score": 1.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0751",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0810",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 6,
+      "deepseek_v4_flash_score": 1,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0813",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0849",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 0,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0850",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 4.0,
+      "deepseek_v4_flash_score": 1.0,
+      "gemma_4_31b_score": 1.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0863",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 7,
+      "deepseek_v4_flash_score": 1,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0868",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 1.0,
+      "deepseek_v4_flash_score": 7.0,
+      "gemma_4_31b_score": 7.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0871",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 1,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0873",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 1,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0897",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 1,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0899",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 1,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0907",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 1.0,
+      "deepseek_v4_flash_score": 1.0,
+      "gemma_4_31b_score": 0.0,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0922",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 1,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0925",
+      "set": "FN",
+      "human_score": 7,
+      "gpt_oss_120b_score": 0,
+      "deepseek_v4_flash_score": 7,
+      "gemma_4_31b_score": 7,
+      "judges_pass": false,
+      "human_pass": true
+    },
+    {
+      "grading_id": "GB-0963",
+      "set": "FN",
+      "human_score": 6,
+      "gpt_oss_120b_score": 1,
+      "deepseek_v4_flash_score": 0,
+      "gemma_4_31b_score": 1,
+      "judges_pass": false,
+      "human_pass": true
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+\begin{thebibliography}{13}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Cohen(1960)]{cohen1960kappa}
+Jacob Cohen.
+\newblock A coefficient of agreement for nominal scales.
+\newblock \emph{Educational and Psychological Measurement}, 20\penalty0
+  (1):\penalty0 37--46, 1960.
+
+\bibitem[de~Moura and Ullrich(2021)]{moura2021lean}
+Leonardo de~Moura and Sebastian Ullrich.
+\newblock The {Lean} 4 theorem prover and programming language.
+\newblock In \emph{Automated Deduction -- CADE 28}, volume 12699 of
+  \emph{Lecture Notes in Computer Science}, pages 625--635. Springer, 2021.
+
+\bibitem[Dekoninck et~al.(2025)Dekoninck, Petrov, Minchev, Balunovi{\'c},
+  Vechev, Marinov, Drencheva, Konova, Shumanov, Tsvetkov, Drenchev, Todorov,
+  Nikolova, Georgiev, Kalinkova, and Ismoldayev]{dekoninck2025opc}
+Jasper Dekoninck, Ivo Petrov, Kristian Minchev, Mislav Balunovi{\'c}, Martin
+  Vechev, Miroslav Marinov, Maria Drencheva, Lyuba Konova, Milen Shumanov,
+  Kaloyan Tsvetkov, Nikolay Drenchev, Lazar Todorov, Kalina Nikolova, Nikolay
+  Georgiev, Vanesa Kalinkova, and Margulan Ismoldayev.
+\newblock The open proof corpus: A large-scale study of {LLM}-generated
+  mathematical proofs.
+\newblock \emph{arXiv preprint arXiv:2506.21621}, 2025.
+
+\bibitem[Gu et~al.(2024)Gu, Jiang, Shi, Tan, Zhai, Xu, Li, Shen, Ma, Liu, Wang,
+  Zhang, Wang, Gao, Ni, and Guo]{gu2024survey}
+Jiawei Gu, Xuhui Jiang, Zhichao Shi, Hexiang Tan, Xuehao Zhai, Chengjin Xu, Wei
+  Li, Yinghan Shen, Shengjie Ma, Honghao Liu, Saizhuo Wang, Kun Zhang, Yuanzhuo
+  Wang, Wen Gao, Lionel Ni, and Jian Guo.
+\newblock A survey on {LLM-as-a-Judge}.
+\newblock \emph{arXiv preprint arXiv:2411.15594}, 2024.
+
+\bibitem[Hubert et~al.(2025)Hubert, Mehta, Sartran, Horv{\'a}th,
+  {\v{Z}}u{\v{z}}i{\'c}, Wieser, Huang, Schrittwieser, Schroecker,
+  et~al.]{hubert2025alphaproof}
+Thomas Hubert, Rishi~S. Mehta, Laurent Sartran, Mikl{\'o}s~Z. Horv{\'a}th,
+  Goran {\v{Z}}u{\v{z}}i{\'c}, Eric Wieser, Aja Huang, Julian Schrittwieser,
+  Yannick Schroecker, et~al.
+\newblock Olympiad-level formal mathematical reasoning with reinforcement
+  learning.
+\newblock \emph{Nature}, 2025.
+\newblock \doi{10.1038/s41586-025-09833-y}.
+\newblock AlphaProof.
+
+\bibitem[Landis and Koch(1977)]{landis1977measurement}
+J.~Richard Landis and Gary~G. Koch.
+\newblock The measurement of observer agreement for categorical data.
+\newblock \emph{Biometrics}, 33\penalty0 (1):\penalty0 159--174, 1977.
+
+\bibitem[Luong et~al.(2025)Luong, Hwang, Nguyen, Ghiasi, Chervonyi, Seo, Kim,
+  Bingham, Lee, Mishra, Zhai, Hu, Michalewski, Kim, Ahn, Bae, Song, Trinh, Le,
+  and Jung]{luong2025robust}
+Thang Luong, Dawsen Hwang, Hoang~H. Nguyen, Golnaz Ghiasi, Yuri Chervonyi,
+  Insuk Seo, Junsu Kim, Garrett Bingham, Jonathan Lee, Swaroop Mishra, Alex
+  Zhai, Huiyi Hu, Henryk Michalewski, Jimin Kim, Jeonghyun Ahn, Junhwi Bae,
+  Xingyou Song, Trieu~Hoang Trinh, Quoc~V. Le, and Junehyuk Jung.
+\newblock Towards robust mathematical reasoning.
+\newblock In \emph{Proceedings of the 2025 Conference on Empirical Methods in
+  Natural Language Processing (EMNLP)}, pages 35418--35442, Suzhou, China,
+  2025. Association for Computational Linguistics.
+\newblock Introduces IMO-Bench, including IMO-GradingBench and the four-bucket
+  grading prompt.
+
+\bibitem[Ma et~al.(2026)Ma, Cojocaru, Kolhe, Louie, Sharif, Zhang, Zhuang,
+  Zaharia, and Min]{ma2026proofgrader}
+Wenjie Ma, Andrei Cojocaru, Neel Kolhe, Bradley Louie, Robin~Said Sharif,
+  Haihan Zhang, Vincent Zhuang, Matei Zaharia, and Sewon Min.
+\newblock Reliable fine-grained evaluation of natural language math proofs.
+\newblock In \emph{International Conference on Learning Representations
+  (ICLR)}, 2026.
+\newblock Introduces ProofBench and ProofGrader.
+
+\bibitem[Naik et~al.(2026)Naik, Shabadi, Alur, and Naik]{naik2026frontier}
+Aaditya Naik, Guruprerana Shabadi, Rajeev Alur, and Mayur Naik.
+\newblock Do we need frontier models to verify mathematical proofs?
+\newblock \emph{arXiv preprint arXiv:2604.02450}, 2026.
+
+\bibitem[Petrov et~al.(2025)Petrov, Dekoninck, Baltadzhiev, Drencheva, Minchev,
+  Balunovi{\'c}, Jovanovi{\'c}, and Vechev]{petrov2025proof}
+Ivo Petrov, Jasper Dekoninck, Lyuben Baltadzhiev, Maria Drencheva, Kristian
+  Minchev, Mislav Balunovi{\'c}, Nikola Jovanovi{\'c}, and Martin Vechev.
+\newblock Proof or bluff? evaluating {LLMs} on 2025 {USA} math olympiad.
+\newblock \emph{arXiv preprint arXiv:2503.21934}, 2025.
+
+\bibitem[Schuirmann(1987)]{schuirmann1987tost}
+Donald~J. Schuirmann.
+\newblock A comparison of the two one-sided tests procedure and the power
+  approach for assessing the equivalence of average bioavailability.
+\newblock \emph{Journal of Pharmacokinetics and Biopharmaceutics}, 15\penalty0
+  (6):\penalty0 657--680, 1987.
+
+\bibitem[Verga et~al.(2024)Verga, Hofst{\"a}tter, Althammer, Su, Piktus,
+  Arkhangorodsky, Xu, White, and Lewis]{verga2024poll}
+Pat Verga, Sebastian Hofst{\"a}tter, Sophia Althammer, Yixuan Su, Aleksandra
+  Piktus, Arkady Arkhangorodsky, Minjie Xu, Naomi White, and Patrick Lewis.
+\newblock Replacing judges with juries: Evaluating {LLM} generations with a
+  panel of diverse models.
+\newblock \emph{arXiv preprint arXiv:2404.18796}, 2024.
+
+\bibitem[Zheng et~al.(2023)Zheng, Chiang, Sheng, Zhuang, Wu, Zhuang, Lin, Li,
+  Li, Xing, Zhang, Gonzalez, and Stoica]{zheng2023judging}
+Lianmin Zheng, Wei-Lin Chiang, Ying Sheng, Siyuan Zhuang, Zhanghao Wu, Yonghao
+  Zhuang, Zi~Lin, Zhuohan Li, Dacheng Li, Eric~P. Xing, Hao Zhang, Joseph~E.
+  Gonzalez, and Ion Stoica.
+\newblock Judging {LLM-as-a-Judge} with {MT-Bench} and {Chatbot Arena}.
+\newblock In \emph{Advances in Neural Information Processing Systems 36
+  (NeurIPS), Datasets and Benchmarks Track}, 2023.
+
+\end{thebibliography}

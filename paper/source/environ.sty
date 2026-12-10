@@ -1,0 +1,10 @@
+% Minimal local shim for environ.sty (absent from this reduced TeX install).
+% neurips_2026.sty uses \NewEnviron for exactly two environments:
+%   {ack}  — acknowledgments section (unused in submission mode)
+%   {hide} — discards its body (anonymizes the author block in submission mode)
+% We predefine both directly and gobble the \NewEnviron calls. On a full
+% TeX Live install, delete this file so the real CTAN environ package is used.
+\ProvidesPackage{environ}[2026/07/26 local shim for neurips_2026.sty]
+\long\def\NewEnviron#1#2{}
+\newenvironment{ack}{\par\section*{Acknowledgments and Disclosure of Funding}}{\par}
+\newenvironment{hide}{\setbox\@tempboxa\vbox\bgroup}{\egroup}

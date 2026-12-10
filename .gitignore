@@ -1,0 +1,22 @@
+# secrets and external data (never commit)
+.env
+gradingbench.csv
+*.parquet
+
+# python / OS
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+
+# LaTeX build output
+paper/source/*.aux
+paper/source/*.log
+paper/source/*.out
+paper/source/*.blg
+paper/source/mathai2026.pdf
+
+# judge-runner scratch output
+*_partial.json
+code/GALLERY.png
+code/*.png
