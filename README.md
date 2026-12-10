@@ -4,6 +4,11 @@
 
 [Paper (arXiv:2608.00004)](https://arxiv.org/abs/2608.00004) · [OpenReview](https://openreview.net/forum?id=AiR1l9katM) · [PDF in this repo](paper/mathai2026.pdf)
 
+
+_**Author's Note:** This repository is an AI-assembled dump of the code and outputs used in my paper. The codebase will allow for the full reproduction of my results, but many files (including DATA_DICTIONARY.md and the remainder of this README) were written entirely by my coding agent, with minimal human review._
+
+---
+
 Grading natural-language mathematical proofs is a recurring cost in evaluating math-reasoning
 systems, and frontier LLM judges are expensive. We ask whether cheap open-weight models can serve
 as reliable judges given a candidate proof, a ground-truth proof, and a human-grading rubric. On a
@@ -18,6 +23,7 @@ independent ProofBench.
 
 This repository holds the final paper and everything needed to regenerate every table, figure and
 number in it from per-instance judge scores.
+
 
 ## Contents
 
